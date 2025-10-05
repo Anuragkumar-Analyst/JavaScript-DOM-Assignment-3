@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOM Projects Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🌟 DOM Projects Hub 🌟</h1>
+
+  <!-- Tabs -->
+  <div class="tabs">
+    <button class="tab active" data-target="todo-content">📝 To-Do List</button>
+    <button class="tab" data-target="calc-content">🧮 Calculator</button>
+    <button class="tab" data-target="clock-content">⏰ Digital Clock</button>
+  </div>
+
+  <!-- To-Do List -->
+  <div id="todo-content" class="content active-content">
+    <div id="todo">
+      <h2>📝 To-Do List</h2>
+      <input type="text" id="taskInput" placeholder="Enter task...">
+      <button id="addBtn">Add</button>
+      <ul id="taskList"></ul>
+    </div>
+  </div>
+
+  <!-- Calculator -->
+  <div id="calc-content" class="content">
+    <div id="calc">
+      <input type="text" id="display" readonly>
+      <div>
+        <button>(</button><button>)</button><button>C</button><button>/</button><br>
+        <button>7</button><button>8</button><button>9</button><button>*</button><br>
+        <button>4</button><button>5</button><button>6</button><button>-</button><br>
+        <button>1</button><button>2</button><button>3</button><button>+</button><br>
+        <button>0</button><button>.</button><button>=</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Digital Clock -->
+  <div id="clock-content" class="content">
+    <div id="clock-box">00:00:00</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
